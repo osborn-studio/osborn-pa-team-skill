@@ -1,0 +1,17 @@
+{
+  "name": "osborn-studio",
+  "owner": {
+    "name": "Osborn Studio"
+  },
+  "metadata": {
+    "description": "Skills from Osborn Studio"
+  },
+  "plugins": [
+    {
+      "name": "osborn-pa-team",
+      "source": "./",
+      "description": "Lets AI coding agents work with schedules, goals, tasks and OKRs in Osborn PA Team through the ospa command. Requires an account on a company-hosted Osborn PA Team server.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "osborn-pa-team",
+  "version": "1.0.0",
+  "description": "Lets AI coding agents work with schedules, goals, tasks and OKRs in Osborn PA Team through the ospa command. Requires an account on a company-hosted Osborn PA Team server.",
+  "author": {
+    "name": "Osborn Studio",
+    "url": "https://github.com/osborn-studio"
+  },
+  "homepage": "https://github.com/osborn-studio/osborn-pa-team-skill",
+  "repository": "https://github.com/osborn-studio/osborn-pa-team-skill",
+  "license": "MIT",
+  "keywords": [
+    "schedule",
+    "tasks",
+    "okr",
+    "team",
+    "productivity"
+  ],
+  "displayName": "Osborn PA Team"
+}

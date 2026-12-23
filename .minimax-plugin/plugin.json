@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "osborn-pa-team",
+  "displayName": "Osborn PA 团队版",
+  "version": "1.0.0",
+  "description": "让 AI 工具用 ospa 命令查看和安排 Osborn PA 团队版里的日程、目标、任务和 OKR。需要公司已部署团队版，并有自己的账号。",
+  "author": "Osborn Studio",
+  "icon": "icon.png",
+  "category": "Productivity",
+  "exampleQueries": [
+    "在 Osborn PA 团队版里看看我今天有什么安排",
+    "同事明天下午什么时候有空？",
+    "给同事加一个任务：整理报价单，下周三前完成"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": [
+    "skills/osborn-pa-team/SKILL.md"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "osborn-pa-team",
+  "version": "1.0.0",
+  "description": "Lets AI coding agents work with schedules, goals, tasks and OKRs in Osborn PA Team through the ospa command. Requires an account on a company-hosted Osborn PA Team server.",
+  "author": {
+    "name": "Osborn Studio",
+    "url": "https://github.com/osborn-studio"
+  },
+  "homepage": "https://github.com/osborn-studio/osborn-pa-team-skill",
+  "repository": "https://github.com/osborn-studio/osborn-pa-team-skill",
+  "license": "MIT",
+  "keywords": [
+    "schedule",
+    "tasks",
+    "okr",
+    "team",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Osborn PA 团队版",
+    "shortDescription": "用一句话查看和安排团队日程、任务和 OKR",
+    "longDescription": "让 AI 工具用 ospa 命令查看和安排 Osborn PA 团队版里的日程、目标、任务和 OKR。需要公司已部署团队版，并有自己的账号。",
+    "developerName": "Osborn Studio",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/osborn-studio/osborn-pa-team-skill",
+    "defaultPrompt": [
+      "在 Osborn PA 团队版里看看我今天有什么安排"
+    ],
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png"
+  }
+}
