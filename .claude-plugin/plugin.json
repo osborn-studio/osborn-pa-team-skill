@@ -16,5 +16,8 @@
     "team",
     "productivity"
   ],
-  "displayName": "Osborn PA Team"
+  "displayName": "Osborn PA Team",
+  "supportUrl": "https://github.com/osborn-studio/osborn-pa-team-skill/issues",
+  "documentationUrl": "https://github.com/osborn-studio/osborn-pa-team-skill#readme",
+  "privacyPolicyUrl": "https://github.com/osborn-studio/osborn-pa-team-skill/blob/main/PRIVACY.md"
 }
